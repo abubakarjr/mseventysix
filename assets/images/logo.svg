@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" role="img" aria-label="MSEVENTY-SIX Travel and Tours Limited Logo">
+  <defs>
+    <linearGradient id="globeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1976D2"/>
+      <stop offset="100%" stop-color="#0B2C5D"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D49B2A"/>
+      <stop offset="100%" stop-color="#F0BD51"/>
+    </linearGradient>
+  </defs>
+  <!-- Emblem -->
+  <circle cx="32" cy="32" r="24" fill="url(#globeGrad)"/>
+  <ellipse cx="32" cy="32" rx="28" ry="11" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" transform="rotate(-24 32 32)"/>
+  <path d="M18 35 L32 23 L46 35" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 39 L32 31 L40 39" fill="none" stroke="#F0BD51" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48" cy="18" r="3" fill="#F0BD51"/>
+  <!-- Brand Text -->
+  <text x="68" y="30" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="18.5" fill="#0B2C5D" letter-spacing="0.4">MSEVENTY-<tspan fill="#D49B2A">SIX</tspan></text>
+  <text x="68" y="44" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="9.5" fill="#1976D2" letter-spacing="1.4">TRAVEL &amp; TOURS LTD</text>
+  <text x="68" y="55" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="7.5" fill="#64748B" letter-spacing="1.1">YOUR JOURNEY, OUR PRIORITY</text>
+</svg>

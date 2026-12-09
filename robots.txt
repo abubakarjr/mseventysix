@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mseventysixtravels.com.ng/sitemap.xml
